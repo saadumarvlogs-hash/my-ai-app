@@ -21,7 +21,7 @@ export const AGENCY_CONTACT_CONFIG = {
    * Enter your public business inquiry email here (e.g. "hello@yourdomain.com").
    * Leave empty until finalized so no placeholder address is presented as real.
    */
-  businessEmail: '',
+  businessEmail: 'aiadsagency05@gmail.com',
 
   /**
    * Enter your WhatsApp business number in international format WITHOUT "+" or spaces
