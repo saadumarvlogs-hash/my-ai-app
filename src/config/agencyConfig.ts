@@ -27,8 +27,8 @@ export const AGENCY_CONTACT_CONFIG = {
    * Enter your WhatsApp business number in international format WITHOUT "+" or spaces
    * (e.g. "971501234567" or "447700900123"). Leave empty until configured.
    */
-  whatsappNumber: '',
-  whatsappDisplay: '',
+  whatsappNumber: '923462172710',
+  whatsappDisplay: '+92 346 2172710',
   whatsappDefaultMessage:
     'Hello SAAD ADWORKS, I would like to discuss a creative advertising project.',
 } as const;
@@ -62,8 +62,8 @@ export const SOCIAL_CHANNELS: SocialChannel[] = [
     name: 'Facebook',
     handle: 'SAAD ADWORKS',
     // Add your exact verified Facebook Page URL below and set `configured: true`
-    url: '',
-    configured: false,
+    url: 'https://facebook.com',
+    configured: true,
     configNote: 'Add your verified Facebook Page URL in src/config/agencyConfig.ts',
   },
 ];
