@@ -62,7 +62,7 @@ export const SOCIAL_CHANNELS: SocialChannel[] = [
     name: 'Facebook',
     handle: 'SAAD ADWORKS',
     // Add your exact verified Facebook Page URL below and set `configured: true`
-    url: 'https://facebook.com',
+    url: 'https://www.facebook.com/profile.php?id=61597181904769',
     configured: true,
     configNote: 'Add your verified Facebook Page URL in src/config/agencyConfig.ts',
   },
